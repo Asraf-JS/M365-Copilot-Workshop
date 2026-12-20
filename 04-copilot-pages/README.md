@@ -79,7 +79,7 @@ Mermaid is a text-based diagramming tool. You write simple instructions and it r
 
 ![Mermaid diagram in Copilot Pages](./images/mermaid-diagram.png)
 
-*Callout 1: the language selector at the top right of the block — it must say Mermaid for the diagram to render. Callout 2: Display options, where you choose Code, Preview, or Horizontal split view (code above, diagram below).*
+*Set the language selector to Mermaid. Use Preview to view the diagram; the ellipsis contains line numbers and line wrap options.*
 
 > **Common mistake:** When Copilot generates a Mermaid code block, it sometimes sets the language to "code" or leaves it blank. Always check the top right of the code block and change it to **Mermaid** if it is not already set. Otherwise the diagram will not render.
 
