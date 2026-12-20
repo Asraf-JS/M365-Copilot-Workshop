@@ -85,9 +85,9 @@ Your AI Usage Guide should acknowledge that Copilot in Work mode can see a broad
 
 ![Suggestion chips](./images/prompt-gallery-2.png)
 
-*Suggestion chips below the message box. The ... button opens the Prompt Lab*
+*Select Suggested below the message box for prompt ideas*
 
-The chips below the message box give you ready-made starting points. With Work IQ on you will see work tasks such as **Catch up**, **Manage projects**, **Meeting prep**, and **People search**; with Work IQ off they switch to general tasks such as **Learn**, **Find**, **Summarise**, and **Suggest**. Click **...** to open the full Prompt Lab.
+Select **Suggested** for ready-made starting points, then choose **Discover more prompts like these** to open the Prompt Lab.
 
 ### Voice input
 
@@ -111,36 +111,35 @@ After you submit a prompt and receive a response, two sets of controls appear.
 
 ![Prompt controls](./images/prompt-controls.png)
 
-*Hover over your submitted prompt to see: edit, copy, schedule, and save*
+*Hover over your submitted prompt to see: edit, copy, and save*
 
 | # | Button | What it does |
 |---|--------|-------------|
 | 1 | **Edit** | Edit your prompt and resubmit without retyping |
 | 2 | **Copy** | Copy your prompt text |
-| 3 | **Schedule this prompt** | Run the prompt automatically on a schedule (for example, every Monday morning) |
-| 4 | **Save prompt** | Save the prompt to *Your saved prompts* in the Prompt Lab |
+| 3 | **Save prompt** | Save the prompt to *Your saved prompts* in the Prompt Lab |
 
 ### Output controls (on Copilot's response)
 
 ![Output controls](./images/output-controls.png)
 
-*Controls on Copilot's response: copy, thumbs up, thumbs down, more options, and sources*
+*Controls on Copilot's response: copy, thumbs up, thumbs down, regenerate, and more options*
 
 | # | Button | What it does |
 |---|--------|-------------|
 | 1 | **Copy** | Copy the full response to clipboard |
 | 2 | **Thumbs up** | Mark the response as helpful (improves suggestions) |
 | 3 | **Thumbs down** | Flag a response that missed the mark and say why |
-| 4 | **More options (...)** | Share response, Edit in Pages, Export to Word, Read aloud, and Schedule this prompt |
-| 5 | **Sources** | See the web pages or work files Copilot used to ground the answer |
+| 4 | **Regenerate** | Generate another response |
+| 5 | **More options (...)** | Share the response, edit in Pages, export to Word, or read aloud |
 
 ### Edit in Pages
 
 ![Edit in pages](./images/edit-in-pages.png)
 
-*More options (...) → Edit in Pages → Add to new page (or Add to recent page)*
+*More options (...) → Edit in Pages → Add to new page*
 
-**Edit in Pages** (in the **...** menu under a response) opens the response as an editable Copilot Page — a live collaborative document you can continue working on. Choose **Add to new page** to start a fresh page, or **Add to recent page** to append to one you already have. This is how you move from research in Copilot Chat into the drafting phase in Topic 04.
+**Edit in Pages** (in the **...** menu under a response) opens the response as an editable Copilot Page. Choose **Add to new page** to start a fresh page. This is how you move from research in Copilot Chat into the drafting phase in Topic 04.
 
 ---
 
@@ -152,7 +151,7 @@ After you submit a prompt and receive a response, two sets of controls appear.
 
 *Temporary chat — this conversation will not be saved to your history*
 
-Click the **Temporary chat** icon (speech bubble, top right) to start a session that is not saved to your chat history and does not create memories. Useful when you want to experiment without it appearing in your recent chats. It still follows your organisation's retention policy.
+Open the **...** menu and select **Start a temporary chat** to start a session that is not saved to your chat history and does not create memories. It still follows your organisation's retention policy.
 
 ### Privacy and compliance indicator
 
@@ -166,9 +165,9 @@ The green shield icon in the top bar indicates that your conversation is protect
 
 ![Recent pages](./images/recent-pages.png)
 
-*Access your recent Copilot Pages from the ... menu (top right)*
+*Access your Copilot Pages from Library → Outputs*
 
-The **...** menu (top right) gives you access to Recent pages, Scheduled prompts, Settings, Download apps, Help and tips, and Send feedback.
+Open **Library** in the sidebar and select **Outputs** to find your Pages.
 
 ### Export to — save a response as a Word document
 
@@ -184,9 +183,9 @@ The **...** menu (top right) gives you access to Recent pages, Scheduled prompts
 
 ![Prompt Lab](./images/prompt-gallery-1.png)
 
-*The Copilot Prompt Lab — your saved prompts, prompt topics, a Job type filter, and Microsoft-suggested prompts*
+*The Copilot Prompt Lab — search prompts and filter by Created by and Topic*
 
-The Prompt Lab (formerly the Prompt Gallery) is a built-in library of Microsoft-suggested prompts, organised by topic and job type. You can also save your own prompts here using the **Save prompt** (bookmark) icon on any prompt you submit — they appear under **Your saved prompts**. Open it with the **...** button next to the suggestion chips below the message box.
+The Prompt Lab (formerly the Prompt Gallery) offers suggested prompts. Open **Suggested** below the message box, then choose **Discover more prompts like these**. Search or filter by **Created by** and **Topic**. You can also save your own prompts using **Save prompt** on a submitted prompt.
 
 ---
 
@@ -217,57 +216,30 @@ See [prompts.md](./prompts.md) for the full set of research prompts to use in th
 
 ---
 
-## Copilot Notebooks — Keep Your Research in One Place
+## Copilot Workspaces — Keep Your Research in One Place
 
-A single chat is fine for one sitting, but research for a guide like this happens over several days and pulls in files, emails and meetings. A **Copilot Notebook** keeps all of that together. You add the chats, files and notes for one project, and Copilot uses everything in the notebook to answer your questions, so you do not have to re-explain the project or re-attach the same files each time.
+A workspace brings a project's shared goal, content and conversations together. Use one for research that continues across sessions or involves a team.
 
-| Chat | Notebook |
-|------|----------|
-| One conversation | Many chats, files and notes for one project |
-| You attach files to each prompt | References stay attached to the notebook |
-| Context is lost when you start a new chat | Copilot remembers the project's context across sessions |
-| Good for a quick question | Good for work that runs over days or weeks |
+### Create a workspace
 
-### Create a notebook
+1. In the Copilot sidebar, open **Workspaces** and choose to create a workspace.
+2. Name it, for example **AI Usage Guide research**. Optionally describe the work, add content or invite teammates, then select **Create**.
 
-1. In the Copilot sidebar, select **Notebooks**. The Notebooks page opens, with your existing notebooks under **Jump back in**.
-2. Select **New notebook** (top right) or the **Create new** card, give the notebook a name, for example *AI Usage Guide research*, and select **Next**.
+![Create a workspace](./images/notebooks-new.png)
 
-![The Notebooks page](./images/notebooks-new.png)
+ ### Add shared content
 
-*Select Notebooks in the sidebar, then New notebook or Create new.*
+ In the workspace, open **Shared content** and select **Add content**. Choose **Work content**, **Upload**, **Links**, or **OneDrive** to add relevant material.
 
-3. In the **Add to** dialog, stay on the **References** tab and tick the material you want Copilot to work from. Copilot lists your recent files, and you can filter by **Files**, **Meetings**, **Emails**, **Sites** or **Teams Chats**. Select **Create** when you are done.
+ ![Add workspace content](./images/notebooks-references.png)
 
-![Adding references to a new notebook](./images/notebooks-references.png)
+ ### Set a shared goal
 
-*The References tab, with the filter tabs, the Upload files, Link and OneDrive files buttons, and the workshop files selected.*
+ Edit **Shared goal** to describe what the workspace is working toward. This gives teammates a common purpose for the project.
 
-You can add more references later with **Add references** in the notebook's **Content** pane on the right.
+ ![Edit the shared goal](./images/notebooks-instructions.png)
 
-### Ways to add references
-
-| Method | How |
-|--------|-----|
-| **Suggestions** | Tick files, meetings, emails, sites or Teams chats from the list Copilot shows |
-| **Upload files** | Select the upload icon and choose a file from your computer |
-| **OneDrive files** | Select the cloud icon, find the file, then add it |
-| **Link** | Select the link icon and paste a link to a file or page |
-| **Move a chat** | From the sidebar, open a chat's **…** menu and choose **Move to notebook**, or use the **Copilot Chats** tab when adding content |
-
-Notebooks accept Word, PowerPoint, Excel and PDF files, Loop components, Copilot Pages and OneNote pages, as well as Outlook emails.
-
-### Give the notebook instructions
-
-Open the notebook's **…** menu (top right) and select **Instructions** to tell Copilot how to behave in this notebook only, for example the audience you are writing for, or a format to follow. Type them into **Tell Copilot how to respond** and select **Save**. This works like the custom instructions you set in Topic 01, but only for this project, and the instructions apply to everyone you share the notebook with.
-
-![Adding instructions to a notebook](./images/notebooks-instructions.png)
-
-*The notebook's … menu, then Instructions, with sample instructions entered.*
-
-> **License note:** Copilot Notebooks need a Microsoft 365 Copilot (Premium) license, and Microsoft is rolling them out to Copilot Chat (Basic) users through 2026. If you do not see Notebooks in your sidebar yet, keep working in a single chat for this topic.
-
-> **Try it:** create a notebook called *AI Usage Guide research*, move your research chat into it, add the [Data_Privacy_AI_Acceptable_Use_Policy.pdf](./Data_Privacy_AI_Acceptable_Use_Policy.pdf) as a reference, then run Part 9 of the prompts.
+ > **Try it:** Create an **AI Usage Guide research** workspace, add the [Data Privacy AI Acceptable Use Policy](./Data_Privacy_AI_Acceptable_Use_Policy.pdf) as shared content, and use it to continue the research prompts.
 
 ---
 
